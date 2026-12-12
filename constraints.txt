@@ -1,0 +1,82 @@
+# Exact versions of every dependency, compiled for Python 3.12+ from pyproject.toml:
+#   uv pip compile pyproject.toml --extra dev --universal --python-version 3.12 --no-header -o constraints.txt
+# Use as: pip install -c constraints.txt -e ".[dev]"
+annotated-doc==0.0.7
+    # via typer
+annotated-types==0.8.0
+    # via pydantic
+colorama==0.4.6 ; sys_platform == 'win32'
+    # via
+    #   pytest
+    #   typer
+contourpy==1.4.0
+    # via matplotlib
+cycler==0.12.1
+    # via matplotlib
+fonttools==4.69.1
+    # via matplotlib
+hypothesis==6.173.2
+    # via treemap-layout-tester (pyproject.toml)
+iniconfig==2.3.1
+    # via pytest
+kiwisolver==1.5.1
+    # via matplotlib
+markdown-it-py==4.3.0
+    # via rich
+matplotlib==3.11.2
+    # via treemap-layout-tester (pyproject.toml)
+mdurl==0.1.2
+    # via markdown-it-py
+numpy==2.5.5
+    # via
+    #   treemap-layout-tester (pyproject.toml)
+    #   contourpy
+    #   matplotlib
+    #   pandas
+packaging==26.4
+    # via
+    #   matplotlib
+    #   pytest
+pandas==3.1.2
+    # via treemap-layout-tester (pyproject.toml)
+pillow==13.0.0
+    # via matplotlib
+pluggy==1.7.0
+    # via pytest
+pydantic==2.14.4
+    # via typer
+pydantic-core==2.50.5
+    # via pydantic
+pygments==2.21.0
+    # via
+    #   pytest
+    #   rich
+pyparsing==3.3.3
+    # via matplotlib
+pytest==9.2.0
+    # via treemap-layout-tester (pyproject.toml)
+python-dateutil==4.0.0
+    # via
+    #   matplotlib
+    #   pandas
+rich==15.0.0
+    # via typer
+ruff==0.17.7
+    # via treemap-layout-tester (pyproject.toml)
+shellingham==1.5.4
+    # via typer
+sortedcontainers==2.4.0
+    # via hypothesis
+typer==0.29.3
+    # via treemap-layout-tester (pyproject.toml)
+typing-extensions==4.16.0
+    # via
+    #   pydantic
+    #   pydantic-core
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via pydantic
+tzdata==2026.6
+    # via
+    #   pandas
+    #   python-dateutil
